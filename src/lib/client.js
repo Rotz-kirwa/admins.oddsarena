@@ -32,7 +32,7 @@ export function createClient(base, scope) {
       return () => clearTimeout(timer);
     }, [path, debounce]);
     const waiting = debounce && delayed !== path;
-    const shared = scope === "public" && ["/stats", "/packages", "/posts", "/announcements", "/payments/methods"].includes(path);
+    const shared = scope === "public" && ["/stats", "/packages", "/posts", "/announcements"].includes(path);
     const query = useQuery({
       queryKey: [scope, shared ? "shared" : identity, path, ...deps],
       enabled: !!path && !waiting,

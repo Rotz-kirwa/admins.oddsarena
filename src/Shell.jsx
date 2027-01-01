@@ -6,9 +6,9 @@ import { siteUrl } from "./lib/origin";
 import { useStaff } from "./lib/session";
 
 export const NAV = [
-  ["", "Overview", LayoutDashboard, "editor"], ["predictions", "Predictions", ListChecks, "editor"], ["jackpots", "Jackpots", Trophy, "editor"],
-  ["content", "Content", Megaphone, "editor"], ["users", "Users", Users, "admin"], ["payments", "Payments", Wallet, "admin"],
-  ["packages", "Packages", Package, "admin"], ["system", "System", Settings, "admin"],
+  ["", "Overview", LayoutDashboard], ["predictions", "Predictions", ListChecks], ["jackpots", "Jackpots", Trophy],
+  ["content", "Content", Megaphone], ["users", "Users", Users], ["payments", "Payments", Wallet],
+  ["packages", "Packages", Package], ["system", "System", Settings],
 ];
 const SiteLink = () => siteUrl ? (
   <a href={siteUrl} target="_blank" rel="noreferrer" className="a-nav-link ml-3" data-testid="admin-view-site">
