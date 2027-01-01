@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background-color: #050807;
+  color: #f4f6f5;
+  font-family: "Figtree", sans-serif;
+}
